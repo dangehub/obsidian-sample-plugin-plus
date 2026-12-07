@@ -8,11 +8,8 @@ export default defineConfig([
   {
     ignores: ["main.js", "node_modules/**", "dist/**", "*.js", "scripts/**", ".ref/**"]
   },
-  // obsidianmd recommended rules require type info, so only apply to TS files
-  ...obsidianmd.configs.recommended.map((config) => ({
-    ...config,
-    files: config.files ?? ["**/*.ts"],
-  })),
+  // obsidianmd recommended config scopes its own rules by file type (type-checked rules only apply to TS files)
+  ...obsidianmd.configs.recommended,
   {
     files: ["**/*.ts"],
     // Enable reporting of unused disable directives (matches Obsidian bot behavior)
