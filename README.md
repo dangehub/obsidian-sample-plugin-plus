@@ -84,6 +84,12 @@ These tools can significantly improve your plugin development workflow:
 - This project already has ESLint preconfigured, you can invoke a check by running `pnpm lint`
 - Together with a custom ESLint [plugin](https://github.com/obsidianmd/eslint-plugin-obsidian) for Obsidian specific code guidelines
 
+## Document Your Code with TSDoc
+
+- The sample code documents its classes, functions and settings with [TSDoc](https://tsdoc.org/) comments (`/** ... */`).
+- Your editor shows these comments when you hover over a name or pick it from autocomplete, the same way it shows the documentation in `obsidian.d.ts`.
+- You can document your own code the same way if you like. It is optional, and most helpful where a name alone does not explain what something does.
+
 ## Quick Start
 
 ### For New Plugins (Using This as a Template)
@@ -281,3 +287,14 @@ If you're upgrading an existing plugin and encounter issues:
 ## API Documentation
 
 See https://docs.obsidian.md
+
+## Contributing to the Upstream Sample Plugin
+
+Only collaborators can open pull requests in the upstream [obsidianmd/obsidian-sample-plugin](https://github.com/obsidianmd/obsidian-sample-plugin) repository. To propose a change there:
+
+1. Fork the upstream repository and commit the change on a branch in your fork.
+2. [Open an issue](https://github.com/obsidianmd/obsidian-sample-plugin/issues/new) that explains the change and why it is needed, and links your branch or commit.
+3. A maintainer reviews the proposal and, if it is accepted, lands the change.
+
+If you created your plugin from this template, remove this section from your README.
+
