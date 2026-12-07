@@ -61,6 +61,16 @@ export default defineConfig([
     },
   },
   {
+    // Template-only exemption: this is a template repository, and manifest.json
+    // is kept verbatim from the upstream official Obsidian sample plugin
+    // ("Sample Plugin" / "...the Obsidian API."), which trips validate-manifest.
+    // Derived projects MUST delete this block after renaming their manifest.
+    files: ["manifest.json"],
+    rules: {
+      "obsidianmd/validate-manifest": "off",
+    },
+  },
+  {
     files: ["**/*.mjs"],
     languageOptions: {
       globals: {
